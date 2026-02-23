@@ -105,4 +105,4 @@ Lift Up vise à devenir un **assistant sportif personnel intelligent**, fiable e
 
 ---
 
-**Lift Up — Train Smart. Progress Smarter.**
+**Lift Up — Ton coach, Ton rythm, Tes résultats**
