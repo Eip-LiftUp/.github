@@ -13,9 +13,8 @@ Lift Up combine plusieurs piliers essentiels du fitness moderne :
 - **Suivi détaillé des performances**
 - **Gestion nutritionnelle intelligente**
 - **Adaptation dynamique des séances**
-- **Fonctionnement Offline-First**
 
-L’application agit comme un **outil d’aide à la décision sportif**, permettant à chacun d’optimiser ses entraînements sans dépendre d’une connexion internet.
+L’application agit comme un **outil d’aide à la décision sportif**, permettant à chacun d’optimiser ses entraînements.
 
 ---
 
@@ -29,7 +28,7 @@ Au cœur de Lift Up se trouve un **moteur logique développé en Rust**, chargé
 - Recommander un apport calorique cohérent
 - Personnaliser les séances selon les objectifs
 
-Tout cela **localement sur l’appareil**, garantissant :
+Tout cela garantissant :
 
 - Rapidité
 - Sécurité
@@ -61,7 +60,6 @@ Lift Up s’adapte à différents profils sportifs :
 
 - **Rust** — moteur logique et algorithmes
 - **Mobile Development** — application mobile
-- **Local Data Processing** — fonctionnement offline
 - **Adaptive Algorithms** — personnalisation intelligente
 
 ---
@@ -70,7 +68,6 @@ Lift Up s’adapte à différents profils sportifs :
 
 Lift Up repose sur plusieurs principes fondamentaux :
 
-- **Offline First** – L’application doit fonctionner sans internet
 - **Sécurité des données** – Les informations restent sur l’appareil
 - **Performance** – Calculs rapides et optimisés
 - **Personnalisation** – Chaque utilisateur est unique
