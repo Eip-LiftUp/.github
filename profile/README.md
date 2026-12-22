@@ -11,7 +11,6 @@ Lift Up combine plusieurs piliers essentiels du fitness moderne :
 
 - **Génération automatique de programmes d’entraînement**
 - **Suivi détaillé des performances**
-- **Gestion nutritionnelle intelligente**
 - **Adaptation dynamique des séances**
 - **Fonctionnement Offline-First**
 
